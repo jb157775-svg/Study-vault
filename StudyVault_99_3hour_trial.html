@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyVault — ₹99 Premium</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#f7f8fc;color:#171923}
+header{height:72px;background:#fff;border-bottom:1px solid #e9eaf0;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;z-index:5}
+.logo{font-size:24px;font-weight:800}.logo span{color:#635bff}.btn{border:0;border-radius:12px;background:#635bff;color:#fff;padding:14px 22px;font-weight:700;font-size:15px;cursor:pointer}.small{padding:10px 16px;text-decoration:none}
+.hero{max-width:1100px;margin:70px auto 45px;padding:0 24px;display:grid;grid-template-columns:1.35fr .75fr;gap:60px;align-items:center}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.5px;color:#635bff}.hero h1{font-size:54px;line-height:1.05;margin:12px 0 20px;letter-spacing:-2px}
+.sub{font-size:19px;color:#606577;line-height:1.6}.actions{display:flex;gap:14px;align-items:center;margin:28px 0}.ghost{color:#635bff;text-decoration:none;font-weight:700}.fine{font-size:12px;color:#858999}
+.card{background:#fff;border:1px solid #e5e6ee;border-radius:24px;padding:30px;box-shadow:0 20px 60px rgba(28,36,80,.1)}
+.badge,.grid span{display:inline-block;background:#eeecff;color:#635bff;font-size:11px;font-weight:800;padding:7px 10px;border-radius:7px}.preview h3{font-size:25px;margin:22px 0 8px}.preview p{color:#707487}.line{height:10px;background:#eef0f6;border-radius:8px;margin:25px 0}
+.features{max-width:1100px;margin:0 auto 90px;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.features div{background:#fff;border:1px solid #e6e7ef;border-radius:16px;padding:22px}.features b,.features span{display:block}.features span{color:#777b8c;margin-top:7px;font-size:14px}
+.plans,.locked{max-width:1000px;margin:0 auto 90px;padding:0 24px}.plans h2,.locked h2{font-size:34px;margin:8px 0 25px}.plan{background:#fff;border:2px solid #635bff;border-radius:22px;padding:30px;display:flex;justify-content:space-between;gap:30px;align-items:center}
+.plan p,.plan li{color:#666b7d}.plan li{margin:10px 0}.price{font-size:42px;font-weight:800;white-space:nowrap;text-align:center}.price small{font-size:14px;color:#777}.price .btn{display:block;margin-top:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.grid article{background:#fff;border:1px solid #e5e6ed;border-radius:18px;padding:23px}.grid p{color:#777}
+footer{text-align:center;padding:35px;color:#8a8d9b;font-size:13px}.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:20;align-items:center;justify-content:center;padding:20px}
+.modal-box{background:#fff;border-radius:20px;padding:28px;max-width:420px;width:100%;text-align:center}.close{background:#eee;color:#222;margin-left:8px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;margin-top:45px}.hero h1{font-size:40px}.features,.grid{grid-template-columns:1fr}.plan{flex-direction:column;align-items:flex-start}.price{width:100%;text-align:left}.price .btn{width:100%}header{padding:0 5%}}
+</style>
+</head>
+<body>
+<header><div class="logo">Study<span>Vault</span></div><a href="#plans" class="btn small">Get Premium</a></header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">3-HOUR PREMIUM TRIAL</p><h1>Premium notes, PDFs & quizzes in one place.</h1>
+<p class="sub">Try premium for <b>3 hours for ₹1</b>. Continue for just <b>₹99/month</b>.</p>
+<div class="actions"><button class="btn" onclick="openTrial()">Start ₹1 Trial</button><a class="ghost" href="#plans">View plan</a></div>
+<p class="fine">Cancel anytime. Payment gateway must be connected before accepting real payments.</p></div>
+<div class="card preview"><div class="badge">PREMIUM</div><h3>3-Hour Trial</h3><p>All premium notes • PDFs • quizzes</p><div class="line"></div><b>₹1 today</b><p>Then ₹99/month after the trial, subject to your payment/subscription setup.</p></div>
+</section>
+
+<section class="features"><div><b>📚 120+ Resources</b><span>Notes and revision PDFs</span></div><div><b>🧠 Practice Quizzes</b><span>Test your preparation</span></div><div><b>⏱️ 3-Hour Trial</b><span>Try premium before subscribing</span></div></section>
+
+<section id="plans" class="plans"><p class="eyebrow">SIMPLE PRICING</p><h2>Premium Monthly</h2>
+<div class="plan"><div><h3>Everything unlocked</h3><p>Start with a ₹1, 3-hour trial.</p><ul><li>All premium PDFs</li><li>Quizzes & revision packs</li><li>New content every month</li><li>Cancel anytime</li></ul></div>
+<div class="price">₹99<small>/month</small><button class="btn" onclick="openTrial()">Start ₹1 Trial</button></div></div></section>
+
+<section class="locked"><p class="eyebrow">PREMIUM CONTENT</p><h2>Members get the complete library</h2>
+<div class="grid"><article><span>PDF</span><h3>Quick Revision Notes</h3><p>Premium member resource</p></article><article><span>QUIZ</span><h3>Daily Practice Test</h3><p>Premium member resource</p></article><article><span>PDF</span><h3>Previous Year Pack</h3><p>Premium member resource</p></article></div></section>
+</main>
+<footer>© 2026 StudyVault · Premium Learning</footer>
+
+<div class="modal" id="modal"><div class="modal-box"><h2>Start ₹1 Trial</h2>
+<p><b>3-hour trial</b> selected. After the trial, the plan is ₹99/month.</p>
+<p style="font-size:12px;color:#777">This button is currently a demo. Connect a real recurring-payment gateway and backend before launch.</p>
+<button class="btn" onclick="checkout()">Continue to Checkout</button><button class="btn close" onclick="closeTrial()">Close</button>
+</div></div>
+<script>
+function openTrial(){document.getElementById('modal').style.display='flex'}
+function closeTrial(){document.getElementById('modal').style.display='none'}
+function checkout(){alert("Demo checkout.\\n\\n₹1 trial + ₹99/month recurring subscription needs a real payment gateway and secure backend.");}
+window.onclick=e=>{if(e.target===document.getElementById('modal'))closeTrial()}
+</script>
+</body>
+</html>
